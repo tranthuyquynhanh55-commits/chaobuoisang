@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Giới thiệu bản thân</title>
+</head>
+
+<body style="
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #b2f1e6, #ffffff);
+">
+
+<div style="
+    width:800px;
+    margin:60px auto;
+    background: #ffffff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+">
+
+    <div style="text-align:center;">
+        <img src="https://via.placeholder.com/160"
+             style="border-radius:50%; border:5px solid #6fd6c7;">
+        <h1 style="margin:15px 0 5px; color:#2f7f73;">
+            Phạm Thị Tâm Anh
+        </h1>
+        <p style="color:#555;">
+            Lớp 12C2A – THPT Chuyên Hùng Vương
+        </p>
+    </div>
+
+    <hr style="margin:30px 0; border:1px solid #dff5f1;">
+
+    <h2 style="color:#2f7f73;">🎯 Mục tiêu</h2>
+    <p style="line-height:1.7; color:#444;">
+        Học tập tốt, hoàn thành chương trình THPT,
+        đỗ vào trường đại học mong muốn và phát triển bản thân.
+    </p>
+
+    <h2 style="color:#2f7f73;">🌱 Sở thích</h2>
+    <p>• Xem phim</p>
+    <p>• Nghe nhạc</p>
+    <p>• Journal</p>
+
+    <hr style="margin:30px 0; border:1px solid #dff5f1;">
+
+    <p style="text-align:center; color:#777;">
+        Trang web giới thiệu bản thân
+    </p>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Biểu đồ sở thích</title>
+
+    <!-- Thư viện vẽ biểu đồ -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body style="margin:0; font-family:Arial; background:#e8faf7;">
+
+    <!-- TIÊU ĐỀ XANH MINT ĐẬM -->
+    <h1 style="
+        text-align:center;
+        padding:30px;
+        margin:0;
+        background:#4fbdb0;
+        color:white;
+    ">
+        Biểu đồ so sánh niềm yêu thích với các hoạt động
+    </h1>
+
+    <div style="
+        width:800px;
+        margin:40px auto;
+        background:white;
+        padding:30px;
+        border-radius:15px;
+        box-shadow:0 10px 20px rgba(0,0,0,0.1);
+    ">
+        <canvas id="myChart"></canvas>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('myChart');
+
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Xem phim', 'Nghe nhạc', 'Journal'],
+                datasets: [{
+                    label: 'Mức độ yêu thích (%)',
+                    data: [90, 80, 60],
+                    backgroundColor: '#4fbdb0'
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100
+                    }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
